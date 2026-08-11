@@ -1,0 +1,15 @@
+# Codex 持久化工具工作区
+/codex_work/
+
+# Excel 临时文件
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+
+# 不允许原始账单或敏感资料进入公开仓库
+private/
+*.pdf
+*账单*
+*流水*
+*密码*
